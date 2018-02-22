@@ -1,4 +1,4 @@
-# Board Setup
+# DragonBoard 410c Setup Notes
 
 ## Linux Environment Setup
 
